@@ -1,0 +1,27 @@
+# DỮ LIỆU CÁ NHÂN - tuyệt đối không đưa lên GitHub
+sessions.json
+*.rdp
+*.pem
+*.ppk
+id_rsa*
+id_ed25519*
+*.key
+
+# Build / môi trường
+.venv/
+venv/
+build/
+dist/
+*.spec
+versioninfo.txt
+__pycache__/
+*.pyc
+*.zip
+
+# X server đóng gói kèm (nặng, tải bằng get_xserver.bat)
+x11/
+
+# Khác
+.vscode/
+.idea/
+Thumbs.db
